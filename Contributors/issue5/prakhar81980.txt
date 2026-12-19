@@ -1,0 +1,38 @@
+Game Name: Geometry Dash
+
+Introduction
+------------
+Geometry Dash made by RobTop games is a musical rhythm based game where timing is everything.
+Its pretty intuitive. clicking makes a jump and holding makes continous jumps. Those are the only 2 possible forms of input throughout the game that are essentially the same.
+
+Observations
+------------
+1. Level Design
+It starts with just throwing us into the first level, where we learn that spikes kill us and we have to jump to avoid obstacles and time our jumps so as to not die.
+It gradually introduces us to mechanics one by one like jumping over 1 then 2 then 3 spikes, holding to jump continously over a series of steps, portals(different coloured portals have different effect)
+the ship in which our cube transforms into on going through a portal, pads(different colours have different effect), orb(same as pads but orb shaped), ball, UFO, Wave, Robot, Spider, Swing.
+
+Everytime a new mechanic is introduced in a level, the player has to figure out by experimenting what happens on what interaction with what game element. Until and unless the player is well aquainted 
+with a game mechanic, there is low chance they can progress to a further point in the level as Geometry dash is not an easy game, it is built on the principle of trying again and again until we get success.
+There is no game over/ dying screen so the friction of dying is very less as as soon as you die, you respawn in a few milliseconds.
+
+2. Visual Cues
+Geometry Dash has many colourful elements like pads, orbs and portals whihch do different things depending on their colour. It has vibrant designs for each level that rock with the music.
+Its usually has only one correct path so it is quite intuitive in where the player should go(the cube moves forward automatically).
+
+3. Learning Through Experimentation
+Since it gives no tutorial player have to learn through testing and experimentation as there is very less friction between dying and starting again this adds to
+this learning through experimentation. The player dies many times in the same section until each introduced game mechanic becomes a habbit.
+
+4. Increasing Difficulty
+The game becomes more challenging by adding so many elements into the level that go by very fast where the player has to time his moves perfectly to advance further.
+Every level is a new experience so starting a level is like starting a new minecraft world, the difficulty for each level is already set instead of being able to choose.
+
+5. Player Experience
+No game mechanic in geometry dash is actually taught except being learned by the game levels. 
+The game perfectly captures the sense of happiness one feels when they pass a hard level after so many unsuccessful tries which get counted.
+Yeah, giving maybe a colour chart for the portals, pads and orbs may have caused fewer in game deaths.
+
+Conclusion
+----------
+The game feeling Intuitive and without much friction when first starting a game is a very big thing for the overall gameplay experience.
