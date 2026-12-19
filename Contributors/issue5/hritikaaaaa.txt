@@ -1,0 +1,15 @@
+Game Name: Subway Surfers
+Introduction - subway surfers is a endless game where you can run across 3 lane train track while dodging obstacles inbetween and also the chasing police officer.it's a simple game where you just have to collect coins, try not to get caught and increase your high score.
+observations : 
+1- level design 
+at first it is very simple and slow with very few obstacle in the path. this provides the player to get familiar with the game with basic switching lanes, jumping, using special powers you get and collect coins. Gradually the speed and no. of obstacles increases causing player to make fast decision and switching lane fast, jumping, climbing trains etc .
+2-visual cues -
+game makes it easy to understand what to do just by looking. low barriers leave open space above them so that player can jump whereas tall barrier have space beneath them signaling the player to roll. you can see train is stationary or moving nd the trail of coin guide you towards safe path and giving you greed to collect them.and also the powers you get , they act instantly making their purpose clear.
+3-learning through experimentation-
+yes it encourages player to learn from mistakes . as when you stumble on any obstacle your game doesnt end but police officer comes near you making you more attentive during the game.using hoverboard also acts as a safety net and gives you a proper second chance, and it lets you try risky moves aswell.
+4-increasing difficulty - 
+the difficulty and complexity increases gradually with time. early at run you dont have to face many obstacle but with time its starts combining multiple obstacle back to back forcing the player to make decision fast and efficiently.it forces player to switch between multiple lanes , jump off train or climb train etc. and yes it feels fair coz of gradual increase of complexity .
+5-Player Experience - 
+Within the first 15 to 20 seconds, you can easily pick up all the main mechanics just by playing. One thing the game could have taught better, is how high the Super Sneakers make you jump. its not obvious from the visuals and it gets trickier to climb on a train if you are not familiar with extra height.
+Conclusion:- 
+by keeping start pretty slow, gradually increasing complexity and keeping visuals clear like coin trails , powers etc Subway Surfers teaches its mechanics naturally without needing a long tutorial.
