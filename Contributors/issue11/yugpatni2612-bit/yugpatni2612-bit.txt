@@ -1,0 +1,22 @@
+1. Your Model
+- model purana wala hi use kar liya chair wala please conside karlo usko bhot mehnat se banaya tha , and uspe aur kam bhi karna tha to vohi choose ka rliya
+
+2. Modelling
+- Modeled from scratch in Blender , baisc techniques use kari thi jayda kuch nahi 
+
+3. UV Mapping
+- Uv mapping 3d model ko 2d image me tod deta hai jisme textures etc lagnane me easy ho
+
+4. Seams & Islands
+- Initially, the UVs of the Cube and cylinder overlap kar raha tha then mene smart uv project use kara with island margin(ye chize ai ne hi batai thi mujhe itna thodi aata he kyoki) kari thi edit mode me jake 0.02 something ki
+
+5. Fixing Issues
+- Smart UV Project ,and offcourse ai, also mene texture ke liye phele ko sculpting brush pack download kar liya tha pbr ki jagah fir usme bhi smajh ne me bhot time laga
+
+6. Texturing-(ye pura ai ne bataya tha)
+- External PBR texture used: FabricLeatherCowhide001 (from ambientCG).
+- Connected Base Color (sRGB), Gloss/Roughness (Non-Color through Invert Color), and Normal map (Non-Color through Normal Map) to the Principled BSDF shader.
+- Packed all external resources into the .blend file and included the texture maps in the Textures/ folder.
+
+7. What You Learned
+- thoda uv mapping ke baare me , thoda blenders ki file ke type and thoda Connecting PBR maps correctly (not really par thoda basic idea hua hai) 
