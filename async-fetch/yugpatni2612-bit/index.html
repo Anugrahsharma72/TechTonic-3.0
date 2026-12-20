@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Profile Card Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>GitHub Profile Card</h1>
+    <form id="search-form">
+      <input
+        type="text"
+        id="username-input"
+        placeholder="Enter GitHub username (e.g. yugpatni2612-bit)"
+        autocomplete="off"
+      />
+      <button type="submit">Search</button>
+    </form>
+
+    <div id="status" class="status hidden"></div>
+    <section id="profile-card" class="card hidden"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
