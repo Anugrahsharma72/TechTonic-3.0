@@ -1,0 +1,26 @@
+1. Sprite Dimensions & Resolution
+- Canvas size: 64x64 pixels for both Player and Enemy
+
+2. Silhouettes & Shapes
+- Dono ke shapes alag alag rakhe hain taki door se samajh aaye ki kaun Enemy hai aur kaun Player.
+- Body structure similar hai, par Player ko rounded/smiling face diya hai aur Enemy ko sharp/boxy face, hair/whiskers, zig-zag mouth, aur weapon ke saath banaya hai.
+
+3. Colour Theory & Palette Desig
+- Palette used: DawnBringer 32 (built-in in Pixelorama / available on Lospec).
+- Dark colours thoda evil lagte hain aur bright colours peaceful lagte hain, isliye Enemy ko dark purple/blue tone aur Player ko bright yellow/orange tone diya hai.
+- Dono mein contrasting purple outline aur orange/yellow torso use kiya hai taaki characters ek hi style ke lagein par clear alag dikhein.
+
+4. Pixel Art Techniques
+A. Hue Shifting
+- Is project mein hue shifting use nahi kari hai. Basically isse colour ek specific degree se colour wheel pe rotate hote hain jisse shading mein zyada contrast dikhta hai.
+
+B. Dithering
+- Dithering bhi use nahi kara hai. Isme 2 colours ke alternating pixels use karke depth ya gradient effect laate hain.
+
+C. Pixel Clusters
+- Pixel clusters ka matlab group of same-colour pixels use karke ek shape ko batana hota hai. Dono sprites mein body, face aur outline ke liye clean same-colour clusters use kiye hain.
+
+D. Outlines & Shading
+- Coloured outlines (purple) aur shading use kari hai.
+- Pehle gradient try kiya tha par usse sab black-black ho gaya tha, isliye shading use kari.
+- Shading mein colour ko neighbour ke brighter ya darker shade pe shift karte hain (is wale sprite mein shading utni achhi nahi lag rahi thi jitni pichle task wale sprite mein thi, par shape aur outline clear rakhe hain).
